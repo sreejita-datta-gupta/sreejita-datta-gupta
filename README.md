@@ -1,6 +1,6 @@
 # Sreejita Datta Gupta
 
-[![Profile Views](https://komarev.com/ghpvc/?username=yotaAI&color=blue&style=flat-square)](https://github.com/sreejita-datta-gupta/)
+[![Profile Views](https://komarev.com/ghpvc/?username=sreejita-datta-gupta&color=blue&style=flat-square)](https://github.com/sreejita-datta-gupta/)
 
 👋 Hi! I'm Sreejita, an Application Development Analyst specializing in Test Automation and CI/CD pipeline integration. My core interest lies in building highly efficient, scalable, and maintainable Selenium-Java frameworks to ensure continuous quality.
 
